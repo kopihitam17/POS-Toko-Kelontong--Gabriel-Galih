@@ -36,6 +36,4 @@ Ini adalah proyek Tugas Akhir saya yang bertujuan untuk memodernisasi operasiona
 ---
 
 ## 📧 Kontak
-**Gabriel Galih Gumelar** *Pelamar Pekerjaan IT Staff*
-Email : cahganthengbanget38@gmail.com
-WA : 085875847237
+**Gabriel Galih Gumelar**
